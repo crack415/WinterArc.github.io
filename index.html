@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Winter Arc Transformation</title>
+<link rel="stylesheet" href="Style.css">
+</head>
+<body>
+<header>
+  <h1>Winter Arc Transformation</h1>
+  <p>Build Muscle & Lose Fat | 8-Week Home Plan</p>
+</header>
+
+<nav>
+  <button onclick="showSection('workouts')">Workouts</button>
+  <button onclick="showSection('nutrition')">Nutrition Tracker</button>
+  <button onclick="showSection('progress')">Progress Tracker</button>
+</nav>
+
+<main>
+  <section id="workouts">
+    <h2>Workout Tracker</h2>
+    <div class="week-day-select">
+      Week: <select id="weekSelect"></select>
+      Day: <select id="daySelect"></select>
+    </div>
+    <div id="exerciseContainer"></div>
+    <p class="quote">"Push yourself because no one else is going to do it for you."</p>
+  </section>
+
+  <section id="nutrition" style="display:none;">
+    <h2>Nutrition Tracker</h2>
+    <div id="nutritionContainer"></div>
+    <button onclick="saveNutrition()" class="button">Save Nutrition</button>
+    <p class="quote">"Your body is your temple, fuel it right."</p>
+  </section>
+
+  <section id="progress" style="display:none;">
+    <h2>Progress Tracker</h2>
+    <div>
+      <label>Weight (kg): <input type="number" id="weightInput" value=""></label>
+      <label>Waist (cm): <input type="number" id="waistInput" value=""></label>
+      <label>Notes: <input type="text" id="notesInput" value=""></label>
+      <button onclick="saveProgress()" class="button">Save Progress</button>
+    </div>
+    <div id="progressLog"></div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
